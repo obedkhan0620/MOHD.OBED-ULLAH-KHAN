@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Calsi</title>    
+    <style>
+   body{
+      background-color: #6d746d;
+      font-family: Arial,sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin:0;
+    }
+
+  .calculator{
+      background-color: #e9dddd;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+      width:300px;
+    }
+   .display{
+      background-color: #312929;
+      color:rgba(28, 185, 14, 0);
+      font-size: 2em;
+      text-align:right;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      height: 50px;
+      overflow-x: auto;
+    }
+  .buttons{
+      display:grid;
+      grid-template-columns: repeat(3,1fr);
+      gap:10px;
+    }
+  .buttons button{
+      padding: 20px;
+      font-size: 1.1em;
+      background-color: #333;
+      color:#fff;
+      border:none;
+      border-radius: 8px;
+      cursor:pointer;
+      transition:background-color 0.3s ease;
+    }
+  .buttons button:hover{
+      background-color: #555;
+    }
+    
+  .buttons.button:active {
+      background-color: #181818;
+    }
+</style>
+</head>
+  <div class="calculator">
+    <div class="display" id="display">
+      0000000
+  </div>    
+  <div class="buttons">
+  <button>AC</button>
+  <button>C</button>
+  <button>ON/OFF<button>
+
+  <button>+</button>
+  <button>-</button>
+  <button>/</button>
+  
+  <button>*</button>
+  <button>%</button>
+  <button>()</button>
+
+  <button>1</button>
+  <button>2</button>
+  <button>3</button>
+
+  <button>4</button>
+  <button>5</button>
+  <button>6</button>
+
+
+  <button>7</button>
+  <button>8</button>
+  <button>9</button>
+ 
+  <button>=</button>
+  <button>0</button>
+  <button>DEL</button>
+    </div>
+  </div>
+</body>
+</html>
